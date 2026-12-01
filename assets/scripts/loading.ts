@@ -1,12 +1,19 @@
-import { _decorator, Component, Node } from 'cc';
+import { _decorator, Component, Node ,ProgressBar,Sprite} from 'cc';
 const { ccclass, property } = _decorator;
 
 @ccclass('loading')
 export class loading extends Component {
-    start() {
+    private bar_bot: Node | null = null;
+    private progressBar: ProgressBar = null;
 
-        //const logo_word = this.node.getChildByName("logo_word");
+    start() {
+        const logo_word = this.node.getChildByName("logo_word");
+        const logo_word_sprite = logo_word.getComponent(Sprite);
+        //const logo_word = this.node.getChildByName("Sprite");
         //logo_word.scale = new Vec3(2,2,1)
+        this.bar_bot = this.node.getChildByName("bar_bot");
+        this.progressBar = this.bar_bot.getComponent(ProgressBar);
+        this.progressBar.progress = 0;
 
         console.log("start");
         
