@@ -173,7 +173,7 @@
     "_priority": 0,
     "_fov": 45,
     "_fovAxis": 0,
-    "_orthoHeight": 748.4745762711865,
+    "_orthoHeight": 674.5539906103286,
     "_near": 0,
     "_far": 2000,
     "_color": {
@@ -557,8 +557,8 @@
     "_prefab": null,
     "_lpos": {
       "__type__": "cc.Vec3",
-      "x": 513.903,
-      "y": 153.44,
+      "x": 75.276,
+      "y": 153.063,
       "z": 0
     },
     "_lrot": {
@@ -570,8 +570,8 @@
     },
     "_lscale": {
       "__type__": "cc.Vec3",
-      "x": -0.3499999999999999,
-      "y": 0.3499999999999999,
+      "x": 0.35,
+      "y": 0.4,
       "z": 1
     },
     "_mobility": 0,
@@ -596,8 +596,8 @@
     "__prefab": null,
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 1376,
-      "height": 768
+      "width": 1153,
+      "height": 112
     },
     "_anchorPoint": {
       "__type__": "cc.Vec2",
@@ -720,7 +720,7 @@
       "__id__": 15
     },
     "_mode": 0,
-    "_totalLength": 1376,
+    "_totalLength": 1153,
     "_progress": 1,
     "_reverse": false,
     "_id": "f8gy7VHQBOPo+BxAjYmwTV"

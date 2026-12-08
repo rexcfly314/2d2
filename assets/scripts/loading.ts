@@ -49,7 +49,11 @@ export class loading extends Component {
     }
     
     update(deltaTime: number) {
-        
+        if(this.progressBar){
+            if(this.progressBar.progress < 1){
+                this.progressBar.progress += 0.005;
+            }
+        }
     }
 }
 
