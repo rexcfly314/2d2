@@ -1,4 +1,4 @@
-import { _decorator, BitmapFont, Component, Label, Node, ProgressBar, Sprite, UITransform } from 'cc';
+import { _decorator, BitmapFont, Component, Label, Node, ProgressBar, Sprite, UITransform,director} from 'cc';
 const { ccclass, property } = _decorator;
 
 @ccclass('loading')
@@ -9,6 +9,7 @@ export class loading extends Component {
     private bar_bot: Node | null = null;
     private progressBar: ProgressBar = null;
     private progreeLabel: Label = null;
+    private isLoad:boolean = false;
 
     start() {
         const logo_word = this.node.getChildByName("logo_word");
@@ -138,6 +139,16 @@ export class loading extends Component {
         if (this.progressBar) {
             if (this.progressBar.progress < 1) {
                 this.progressBar.progress += 0.005;
+                this.UpdateProgressLabel();
+            } else if(this.isLoad == false && this.progressBar.progress >= 1) {
+                this.isLoad = true;
+                director.preloadScene("main",(err)=>{
+                    if(err){
+                        console.log("error", err);
+                        return;
+                    }
+                    director.loadScene("main")
+                });
             }
         }
     }
@@ -161,7 +172,7 @@ export class loading extends Component {
         this.progreeLabel.string = "0";
     }
  
-    private updateProgrssLabel() {
+    private UpdateProgressLabel() {
         if (this.progreeLabel && this.progressBar) {
             this.progreeLabel.string = Math.floor(this.progressBar.progress * 100).toString();
         }
