@@ -756,7 +756,10 @@
     },
     "_enabled": true,
     "__prefab": null,
-    "progressFont": null,
+    "progressFont": {
+      "__uuid__": "6b2bbebd-a0fd-425d-bf9c-783cc79e2139",
+      "__expectedType__": "cc.BitmapFont"
+    },
     "_id": "edQKoqH+5Ecb/yTAy49QVt"
   },
   {
